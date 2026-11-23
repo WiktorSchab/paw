@@ -37,6 +37,10 @@ class Forecast
     {
         return $this->id;
     }
+    public function getFahrenheit(): float
+    {
+        return $this->getTempCelc() * 9 / 5 + 32;
+    }
 
     public function getLocation(): ?Location
     {
